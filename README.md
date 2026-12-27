@@ -29,7 +29,7 @@
 | Layer | Status |
 |---|---|
 | RBI/NPCI rules | Checked against RBI circular DPSS.CO.PD No. 629 (20 Sep 2019) and NPCI OC 93 (joint IMPS/UPI). Cut-off, day count and compensation recipient confirmed from the OC 93 text. See [open-items](01-rules/open-items.md) |
-| Scale of problem | RBI Ombudsman Annual Report 2024-25 (published data) |
+| Scale of problem | RBI Annual Report of the Ombudsman Scheme 2025-26 (published data) |
 | Customer evidence | Public complaints coded (X and Play Store). Survey run: 35 real responses, 28 with a failed debit (counts in [02-evidence](02-evidence/README.md)). No interviews were done. Every pain point is a hypothesis until confirmed |
 
 Nothing in this repo is invented data. All survey responses are from real people.
@@ -70,7 +70,7 @@ Charts are generated from the coding sheet by [make_charts.py](03-analysis/make_
 | [02-evidence](02-evidence) | Complaint coding sheet, data dictionary, in-app message audit, survey, collection and analysis scripts |
 | [03-analysis](03-analysis) | Stakeholders and RACI, flows, gap analysis, options, decision log, charts, existing solutions |
 | [04-requirements](04-requirements) | BRD and FRD, data requirements, user stories, release plan, status model, metrics and risks |
-| [05-wireframes](05-wireframes) | Three mobile screens plus the escalation-sent state (PNG), with the Figma link |
+| [05-wireframes](05-wireframes) | Three mobile screens plus the escalation-sent state (PNG) |
 | [06-uat](06-uat) | 21 UAT cases and traceability matrix |
 
 ## Key decisions
@@ -88,7 +88,6 @@ All 14 decisions, with alternatives and evidence, are in the [decision log](03-a
 ## What I would do next
 
 - Test the three wireframes with 3 to 5 users and record what they say.
-- Share the clickable Figma prototype link (the design file is linked in 05-wireframes).
 - Validate the status-feed dependency with a bank or app partner, since the whole proposal rests on it.
 - Replace "indicative" hypotheses with tested ones as better evidence arrives.
 
