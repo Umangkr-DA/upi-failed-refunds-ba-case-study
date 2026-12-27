@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" width="360" height="640" font-family="Arial, sans-serif">
+<rect width="360" height="640" fill="#f5f6f8"/>
+<rect x="0" y="0" width="360" height="56" fill="#1f2a44"/>
+<text x="16" y="34" font-size="16" fill="#fff" font-weight="bold">Payment failed</text>
+
+<rect x="16" y="72" width="328" height="86" rx="10" fill="#fff" stroke="#d5d9e0"/>
+<text x="30" y="98" font-size="22" font-weight="bold" fill="#1f2a44">₹1,250</text>
+<text x="30" y="120" font-size="13" fill="#555">To: Merchant name · 20 Dec 2026</text>
+<text x="30" y="142" font-size="12" fill="#555">Type: Merchant payment</text>
+<rect x="250" y="84" width="82" height="26" rx="13" fill="#fff3cd" stroke="#e0b400"/>
+<text x="291" y="102" font-size="12" text-anchor="middle" fill="#7a5c00">Pending</text>
+<rect x="16" y="172" width="328" height="64" rx="10" fill="#e8f1ff" stroke="#9bbcf0"/>
+<text x="30" y="198" font-size="14" font-weight="bold" fill="#1f2a44">Money due back by 25 Dec 2026</text>
+<text x="30" y="220" font-size="12" fill="#445">Merchant payment: T+5 days</text>
+<rect x="16" y="250" width="328" height="70" rx="10" fill="#fff" stroke="#d5d9e0"/>
+<text x="30" y="274" font-size="12" fill="#333">Failed debits must be reversed by the deadline.</text>
+<text x="30" y="292" font-size="12" fill="#333">If the money is returned late, you are owed</text>
+<text x="30" y="310" font-size="12" fill="#333">₹100 for each late day.</text>
+<text x="16" y="348" font-size="13" font-weight="bold" fill="#1f2a44">Timeline</text>
+<circle cx="30" cy="372" r="5" fill="#1f2a44"/><text x="46" y="376" font-size="12" fill="#333">Debited · 20 Dec</text>
+<circle cx="30" cy="398" r="5" fill="#1f2a44"/><text x="46" y="402" font-size="12" fill="#333">Failed · 20 Dec</text>
+<circle cx="30" cy="424" r="5" fill="#bbb"/><text x="46" y="428" font-size="12" fill="#777">Awaiting reversal</text>
+</svg>

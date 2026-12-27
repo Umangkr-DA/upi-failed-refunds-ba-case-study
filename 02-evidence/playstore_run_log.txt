@@ -1,0 +1,8 @@
+Run date: 2026-12-21 02:12
+Window: reviews since 2025-12-26; scores 1-2 only; langs=en; country=in
+Apps: GPay, PhonePe, Paytm, BHIM; sort=newest; keyword filter = debit word AND failure/refund word, minus fraud/wrong-recipient words
+GPay: fetched 4000 (back to 2026-04-30), kept 21 candidates
+PhonePe: fetched 4000 (back to 2026-04-20), kept 19 candidates
+Paytm: fetched 3666 (back to 2025-12-26), kept 16 candidates
+BHIM: fetched 3876 (back to 2025-12-26), kept 71 candidates
+Total candidates: 127; stratified random sample, up to 15 per app (seed 42): 60
